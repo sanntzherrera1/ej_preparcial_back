@@ -1,0 +1,1 @@
+console.log("Seccion ej de promesas")
